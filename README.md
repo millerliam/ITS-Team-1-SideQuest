@@ -27,7 +27,7 @@ Lia Miller (Northeastern ITS). Everything runs from one command: `pipeline.py`.
 4. **Credentials:** `cp config.example.sh config.sh`, then fill in:
    - `MIST_TOKEN`: a read-only Mist API token (Organization > Settings > API Token, Observer role).
    - `MIST_HOST`: `api.ac2.mist.com` (Northeastern's Mist cloud).
-   - `MIST_ORG_ID`: `65a8fd1a-bdd1-4bc2-8253-534031211499`.
+   - `MIST_ORG_ID`: `<your Mist org ID>`.
    - `DATA_DIR`: where data is stored, e.g. `$HOME/netdata`.
    Never commit or share `config.sh`.
 5. **Test:**
