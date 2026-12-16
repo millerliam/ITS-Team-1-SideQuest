@@ -1,0 +1,35 @@
+{
+  "collect_lookback_hours": 48,
+  "collect_events_via_site": "Hillel",
+  "collect_service_levels_for_all_sites": true,
+  "collect_metrics": [
+    "coverage",
+    "roaming",
+    "time-to-connect",
+    "capacity"
+  ],
+  "exclude_planned": true,
+  "keep_overnight": false,
+  "exclude_dates": [
+    "2026-11-25:2026-11-29"
+  ],
+  "top": 50,
+  "days_of_history": 60,
+  "rules": {
+    "review_repeat_outages_7d": 2,
+    "review_many_outages_7d": 3,
+    "review_port_drops_7d": 3,
+    "review_restarts_7d": 2,
+    "group_min_aps": 3,
+    "experience_min_busy_hours": 10,
+    "experience_roaming": 0.9,
+    "experience_time_to_connect": 0.96,
+    "experience_capacity": 0.96,
+    "experience_coverage": 0.85
+  },
+  "urgent_days": 14,
+  "urgent_min_outages": 3,
+  "incident_new_problem_users": 1,
+  "incident_users_list_min": 2,
+  "new_quiet_days": 14
+}

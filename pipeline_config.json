@@ -1,0 +1,21 @@
+{
+  "sites": "ALL",
+  "metrics": ["coverage", "capacity", "time-to-connect", "failed-to-connect",
+              "roaming", "throughput", "ap-availability", "ap-health"],
+  "collect_summaries": false,
+  "collect_lookback_hours": 168,
+
+  "incident_event_pattern": "DISCONNECT|RESTART|REBOOT|CRASH|OFFLINE|UNREACHABLE|DOWN",
+  "report_days": 7,
+  "crowded_quantile": 0.8,
+
+  "alerts": {
+    "ap_incidents_24h": 3,
+    "switch_wide_min_aps": 3,
+    "switch_incidents_per_week": 50
+  },
+  "webhook_url": "",
+
+  "feature_days": 28,
+  "label_horizon_hours": 24
+}

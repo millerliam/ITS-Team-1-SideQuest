@@ -1,0 +1,18 @@
+# secrets
+config.sh
+# data and outputs (large, internal)
+mist/
+ml/
+analysis/
+predictions/
+logs/
+data/
+*.csv
+*.json.tmp
+# Python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.xlsx
+wifi_pipeline/
